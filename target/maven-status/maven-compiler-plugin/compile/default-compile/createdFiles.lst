@@ -1,0 +1,9 @@
+com\workflow\camel\CamelApplication.class
+com\workflow\camel\config\CamelServletConfig.class
+com\workflow\camel\service\CamelTransformationService.class
+com\workflow\camel\model\WorkflowExecutionResponse.class
+com\workflow\camel\service\CamelTransformationService$1.class
+com\workflow\camel\processor\TransformationProcessor.class
+com\workflow\camel\model\OAuthConfig.class
+com\workflow\camel\model\WorkflowExecutionRequest.class
+com\workflow\camel\routes\WorkflowRouteBuilder.class
